@@ -1,4 +1,4 @@
-export const SITE_URL = "https://mecanica-mg.vercel.app";
+export const SITE_URL = "https://mecanica-mg-seven.vercel.app";
 
 export const COMPANY = {
   tradeName: "Mecânica e Autopeças MG",
