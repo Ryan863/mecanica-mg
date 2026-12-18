@@ -175,17 +175,17 @@ export const SERVICES: readonly ServiceItem[] = [
     id: "suspensao",
     number: "03",
     category: "mecanica",
-    badge: "Parte Rodante",
-    title: "Suspensão & Parte Rodante",
+    badge: "Parte Rodante & Freio",
+    title: "Molejo, Suspensão & Freios",
     description:
-      "Manutenção preventiva, corretiva e substituição de feixes de molas, amortecedores, pinos, embuchamentos e componentes de eixo para carga pesada.",
-    highlights: ["Preventiva e corretiva", "Estabilidade sob carga"],
+      "Manutenção preventiva e corretiva de feixes de molas (molejo), troca de lonas de freio, revisão de cubos e rolamentos, amortecedores, pinos e embuchamentos.",
+    highlights: ["Troca de lona e cubo", "Molejo e feixe de molas"],
     image: "/images/srv-suspensao.jpg",
     alt: "Estoque de feixes de molas e componentes de suspensão pesada na Mecânica e Autopeças MG",
     gridSpan: "md:col-span-4",
     aspectClass: "aspect-[4/3]",
     whatsappUrl: buildWhatsAppUrl(
-      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Suspensão e Parte Rodante."
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para molejo, suspensão, cubo ou troca de lona de freio."
     ),
   },
   {
@@ -240,6 +240,73 @@ export const SERVICES: readonly ServiceItem[] = [
     ),
   },
 ];
+
+export const ROUTINE_SERVICES = [
+  {
+    number: "01",
+    title: "Troca de Lona de Freio",
+    detail: "Lonas, patins, tambores, catracas e revisão de freio a ar.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Troca de Lona de Freio."
+    ),
+  },
+  {
+    number: "02",
+    title: "Revisão de Cubo & Rolamentos",
+    detail: "Desmontagem, limpeza, troca de retentores, rolamentos e graxa.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Revisão de Cubo e Rolamentos."
+    ),
+  },
+  {
+    number: "03",
+    title: "Molejo & Feixe de Molas",
+    detail: "Troca de lâminas, arqueamento, grampos, pinos e buchas.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Molejo e Feixe de Molas."
+    ),
+  },
+  {
+    number: "04",
+    title: "Embuchamento & Eixo Dianteiro",
+    detail: "Manga de eixo, terminais, barras de direção e folgas na rodante.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Embuchamento e Eixo Dianteiro."
+    ),
+  },
+  {
+    number: "05",
+    title: "Embreagem & Acionamento",
+    detail: "Substituição de kit embreagem, platô, disco, rolamento e servo.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Embreagem e Acionamento."
+    ),
+  },
+  {
+    number: "06",
+    title: "Cardan & Cruzetas",
+    detail: "Troca de cruzetas, rolamento de centro e revisão de folgas.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Cardan e Cruzetas."
+    ),
+  },
+  {
+    number: "07",
+    title: "Óleo & Filtros Diesel",
+    detail: "Troca de óleo de motor, câmbio e diferencial com filtros.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Troca de Óleo e Filtros Diesel."
+    ),
+  },
+  {
+    number: "08",
+    title: "Cuícas, Válvulas & Ar",
+    detail: "Reparo de vazamentos de ar, cuícas de freio e conexões pneumáticas.",
+    whatsappUrl: buildWhatsAppUrl(
+      "Olá! Vim pelo site da Mecânica e Autopeças MG e preciso de orçamento para Cuícas, Válvulas e Sistema de Ar."
+    ),
+  },
+] as const;
 
 export const DIFFERENTIALS = [
   {

@@ -36,6 +36,9 @@ export const metadata: Metadata = {
     "Caixa de Direção Caminhão",
     "Alongamento de Chassis Videira",
     "Câmbio e Suspensão Pesada",
+    "Troca de Lona de Freio Videira",
+    "Molejo e Feixe de Molas Caminhão",
+    "Revisão de Cubo e Rolamento",
     "Rodovia Contorno Sul Videira",
   ],
   alternates: {
@@ -167,6 +170,20 @@ const jsonLd = {
         itemOffered: {
           "@type": "Service",
           name: "Suspensão e Parte Rodante",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Troca de Lona de Freio, Cubo e Rolamentos",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Molejo, Feixe de Molas e Preventiva Diesel",
         },
       },
       {

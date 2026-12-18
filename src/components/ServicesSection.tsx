@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import {
+  ROUTINE_SERVICES,
   SERVICE_CATEGORIES,
   SERVICES,
   type ServiceCategoryId,
@@ -147,6 +148,56 @@ export function ServicesSection() {
               </article>
             );
           })}
+        </div>
+
+        {/* Serviços básicos & rotina de estrada */}
+        <div className="scroll-reveal-group mt-14 overflow-hidden rounded-sm border border-zinc-900/15 bg-[#F4F4F5]">
+          <div className="flex flex-col gap-2 bg-[#0A0A0B] px-6 py-5 text-white sm:flex-row sm:items-center sm:justify-between sm:px-8">
+            <div>
+              <p className="text-[10px] font-bold tracking-[0.22em] text-[#F26522] uppercase">
+                SERVIÇOS BÁSICOS &amp; ROTINA DE ESTRADA
+              </p>
+              <h3 className="mt-1 font-display text-lg font-bold tracking-tight text-white uppercase sm:text-xl">
+                Troca de lona, cubo, molejo e preventiva no dia a dia.
+              </h3>
+            </div>
+            <span className="text-[11px] font-semibold tracking-[0.16em] text-zinc-300 uppercase">
+              PEÇAS NO BALCÃO + BOX NO MESMO ENDEREÇO
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 gap-px bg-zinc-900/12 sm:grid-cols-2 lg:grid-cols-4">
+            {ROUTINE_SERVICES.map((item) => (
+              <a
+                key={item.number}
+                href={item.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex min-h-[132px] flex-col justify-between bg-white p-5 transition-colors hover:bg-[#0A0A0B] hover:text-white"
+              >
+                <div>
+                  <div className="flex items-center justify-between">
+                    <span className="text-[11px] font-bold tracking-[0.2em] text-[#C2410C] tabular-nums group-hover:text-[#F26522]">
+                      {item.number}
+                    </span>
+                    <ArrowRight
+                      className="h-3.5 w-3.5 text-zinc-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#F26522]"
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <h4 className="mt-3 font-display text-base font-bold tracking-tight text-[#0A0A0B] uppercase group-hover:text-white">
+                    {item.title}
+                  </h4>
+                  <p className="mt-1.5 text-xs leading-relaxed text-zinc-600 group-hover:text-zinc-300">
+                    {item.detail}
+                  </p>
+                </div>
+                <span className="mt-4 text-[10px] font-bold tracking-[0.16em] text-[#C2410C] uppercase group-hover:text-[#F26522]">
+                  ORÇAR NO WHATSAPP
+                </span>
+              </a>
+            ))}
+          </div>
         </div>
       </div>
     </section>
