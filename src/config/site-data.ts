@@ -52,8 +52,8 @@ export const CONTACTS = {
   },
 } as const;
 
-const MAPS_QUERY =
-  "Mecânica e Autopeças MG, Rodovia Contorno Sul Luiz Henrique da Silveira, 480, Videira - SC, 89567-899";
+// Coordenadas do perfil oficial no Google Maps
+const MAPS_COORDS = "-27.0148848,-51.1306273";
 
 export const LOCATION = {
   street: "Rodovia Contorno Sul Luiz Henrique da Silveira, nº 480",
@@ -63,9 +63,9 @@ export const LOCATION = {
   postalCode: "89567-899",
   fullAddress:
     "Rodovia Contorno Sul Luiz Henrique da Silveira, nº 480 — entre os bairros Menegola e São Francisco / Santa Lúcia, Videira - SC, CEP 89567-899",
-  mapsSearchUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(MAPS_QUERY)}`,
-  mapsDirectionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(MAPS_QUERY)}`,
-  mapsEmbedUrl: `https://maps.google.com/maps?q=${encodeURIComponent(MAPS_QUERY)}&t=&z=15&ie=UTF8&iwloc=&output=embed`,
+  mapsSearchUrl: `https://www.google.com/maps/search/?api=1&query=${MAPS_COORDS}`,
+  mapsDirectionsUrl: `https://www.google.com/maps/dir/?api=1&destination=${MAPS_COORDS}`,
+  mapsEmbedUrl: `https://maps.google.com/maps?q=${MAPS_COORDS}&t=&z=16&ie=UTF8&iwloc=&output=embed`,
 } as const;
 
 export const HOURS = {
@@ -147,7 +147,7 @@ export const SERVICES: readonly ServiceItem[] = [
       "Manutenção, troca, recuperação e testes em bancada hidráulica específica para assegurar pressão, estanqueidade e precisão antes da montagem.",
     highlights: ["Bancada de testes dedicada", "Recuperação e troca completa"],
     image: "/images/srv-direcao.jpg",
-    alt: "Caixa de direção hidráulica de caminhão pesado em bancada de testes com manômetros na Mecânica e Autopeças MG",
+    alt: "Máquina de teste hidráulico de caixas de direção na oficina da Mecânica e Autopeças MG, em Videira - SC",
     gridSpan: "md:col-span-7",
     aspectClass: "aspect-[16/10]",
     whatsappUrl: buildWhatsAppUrl(
@@ -181,7 +181,7 @@ export const SERVICES: readonly ServiceItem[] = [
       "Manutenção preventiva, corretiva e substituição de feixes de molas, amortecedores, pinos, embuchamentos e componentes de eixo para carga pesada.",
     highlights: ["Preventiva e corretiva", "Estabilidade sob carga"],
     image: "/images/srv-suspensao.jpg",
-    alt: "Conjunto de suspensão pesada, feixe de molas e eixo de caminhão diesel em manutenção",
+    alt: "Estoque de feixes de molas e componentes de suspensão pesada na Mecânica e Autopeças MG",
     gridSpan: "md:col-span-4",
     aspectClass: "aspect-[4/3]",
     whatsappUrl: buildWhatsAppUrl(
@@ -198,7 +198,7 @@ export const SERVICES: readonly ServiceItem[] = [
       "Adequação estrutural de entre-eixos para implementos rodoviários com alinhamento rigoroso, solda certificada e conformidade técnica.",
     highlights: ["Dentro das normas técnicas", "Alinhamento estrutural"],
     image: "/images/srv-chassis.jpg",
-    alt: "Chassi de aço de caminhão pesado em processo de alongamento e solda técnica na oficina",
+    alt: "Mecânico da equipe MG cortando peça de aço com esmerilhadeira na oficina em Videira - SC",
     gridSpan: "md:col-span-8",
     aspectClass: "aspect-[16/9]",
     whatsappUrl: buildWhatsAppUrl(
@@ -215,7 +215,7 @@ export const SERVICES: readonly ServiceItem[] = [
       "Balcão especializado com peças e acessórios novos e usados para caminhões, ônibus e utilitários — agilidade imediata para frotas e motoristas.",
     highlights: ["Peças novas e usadas", "Pronta consulta no balcão"],
     image: "/images/srv-pecas.jpg",
-    alt: "Seção completa de autopeças diesel com estoque organizado para linha pesada em Videira - SC",
+    alt: "Prateleiras do estoque de autopeças para linha pesada na Mecânica e Autopeças MG, Videira - SC",
     gridSpan: "md:col-span-7",
     aspectClass: "aspect-[16/10]",
     whatsappUrl: buildWhatsAppUrl(

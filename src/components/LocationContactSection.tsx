@@ -20,7 +20,7 @@ export function LocationContactSection() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="scroll-reveal-group max-w-2xl">
           <p className="text-[11px] font-bold tracking-[0.22em] text-[#C2410C] uppercase">
-            04 / LOCALIZAÇÃO &amp; CONTATO
+            05 / LOCALIZAÇÃO &amp; CONTATO
           </p>
           <h2 className="mt-3 font-display text-3xl leading-[1.08] font-bold tracking-tight text-[#0A0A0B] uppercase sm:text-4xl">
             Na Rodovia Contorno Sul, acesso direto para veículos pesados.

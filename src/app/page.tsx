@@ -1,6 +1,7 @@
 import { FilmGrainOverlay } from "@/components/FilmGrainOverlay";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { FooterCtaSection } from "@/components/FooterCtaSection";
+import { GallerySection } from "@/components/GallerySection";
 import { HeroSection } from "@/components/HeroSection";
 import { IntegratedStructureSection } from "@/components/IntegratedStructureSection";
 import { LandingExperience } from "@/components/LandingExperience";
@@ -19,6 +20,7 @@ export default function Home() {
         <ServicesSection />
         <IntegratedStructureSection />
         <ProcessSection />
+        <GallerySection />
         <LocationContactSection />
       </LandingExperience>
       <FooterCtaSection />

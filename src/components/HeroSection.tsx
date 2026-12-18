@@ -15,16 +15,16 @@ export function HeroSection() {
       >
         <Image
           src="/images/hero-desktop.jpg"
-          alt="Caminhão diesel pesado em box industrial da Mecânica e Autopeças MG em Videira - SC"
+          alt="Fachada e boxes da Mecânica e Autopeças MG na Rodovia Contorno Sul, em Videira - SC"
           fill
           priority
           fetchPriority="high"
           sizes="100vw"
-          className="hidden object-cover object-center md:block"
+          className="hidden object-cover object-[75%_center] md:block"
         />
         <Image
           src="/images/hero-mobile.jpg"
-          alt="Caminhão diesel pesado em oficina industrial Mecânica e Autopeças MG"
+          alt="Galpão da Mecânica e Autopeças MG em Videira - SC"
           fill
           priority
           fetchPriority="high"
