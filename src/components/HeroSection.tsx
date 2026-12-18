@@ -29,7 +29,7 @@ export function HeroSection() {
           priority
           fetchPriority="high"
           sizes="100vw"
-          className="block object-cover object-[center_20%] md:hidden"
+          className="block object-cover object-[center_38%] md:hidden"
         />
 
         {/* Top subtle fade for seamless Navbar contrast */}
@@ -53,7 +53,7 @@ export function HeroSection() {
       </div>
 
       {/* Lower asymmetric 12-column editorial stage */}
-      <div className="relative z-10 mx-auto mt-auto w-full max-w-7xl px-5 pt-44 pb-8 sm:px-8 sm:pt-56 lg:pt-64">
+      <div className="relative z-10 mx-auto mt-auto w-full max-w-7xl px-5 pt-56 pb-8 sm:px-8 sm:pt-56 lg:pt-64">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end lg:gap-10">
           <div className="lg:col-span-7">
             <div className="hero-reveal mb-4 flex items-center gap-3">
@@ -113,7 +113,7 @@ export function HeroSection() {
 
       {/* Full-width architectural hairline pillar bar */}
       <div className="hero-reveal relative z-10 w-full border-t border-white/15 bg-[#0A0A0B]/85 backdrop-blur-md">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/10 px-5 sm:grid-cols-2 sm:divide-y-0 sm:px-8 lg:grid-cols-4 lg:divide-x">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 divide-y divide-white/10 px-5 sm:grid-cols-2 sm:divide-y-0 sm:px-8 lg:grid-cols-4 lg:divide-x lg:pr-36">
           {HERO_PILLARS.map((pillar) => (
             <div
               key={pillar.number}
