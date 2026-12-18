@@ -38,7 +38,7 @@ export function Navbar() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 h-[72px] w-full border-b border-white/10 bg-[#0A0A0B]/88 backdrop-blur-md">
+      <header className="sticky top-0 z-50 h-[72px] w-full border-b border-white/10 bg-[#0A0A0B]/78 backdrop-blur-md">
         <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-4 px-5 sm:px-8">
           <a
             href="#inicio"
@@ -70,7 +70,15 @@ export function Navbar() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-4">
+            <a
+              href={CONTACTS.phonePrimary.href}
+              className="hidden items-center gap-2 text-[11px] font-medium tracking-[0.12em] text-zinc-300 transition-colors hover:text-[#F26522] xl:inline-flex tabular-nums"
+            >
+              <Phone className="h-3.5 w-3.5 text-[#F26522]" aria-hidden="true" />
+              <span>{CONTACTS.phonePrimary.display}</span>
+            </a>
+
             <a
               href={CONTACTS.whatsappDefaultUrl}
               target="_blank"
